@@ -1,1 +1,0 @@
-En esta web, se van a mostrar todo lo necesario para el proyecto
