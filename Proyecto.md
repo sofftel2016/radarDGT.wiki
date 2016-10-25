@@ -8,11 +8,87 @@ Despues de una charla, hemos rectificado la planificación en este enlace:
 # **1. ITERACIÓN**
 
 ## 1.1 Analisis de requisitos
+Documento Análisis de Requisitos
+
+## 1.2 Modelo de Análisis
+
+### 1.2.1 Diagrama de requisitos
+
+### 1.2.2 Diagrama de clases de analisis
+
+### 1.2.3 Diagrama de casos de uso
+
+## 1.3 Modelo de Diseño
+
+### 1.2.2 Diagrama de clases de diseño
+
+## 1.4 Implementación
+
+Documentación del componente desarrollado
 
 # **2. ITERACIÓN**
 
+## 1.1 Analisis de requisitos
+Documento Análisis de Requisitos
+
+## 1.2 Modelo de Análisis
+
+### 1.2.1 Diagrama de requisitos
+
+### 1.2.2 Diagrama de clases de analisis
+
+### 1.2.3 Diagrama de casos de uso
+
+## 1.3 Modelo de Diseño
+
+### 1.2.2 Diagrama de clases de diseño
+
+## 1.4 Implementación
+
+Documentación del componente desarrollado
+
 # **3. ITERACIÓN**
+
+## 1.1 Analisis de requisitos
+Documento Análisis de Requisitos
+
+## 1.2 Modelo de Análisis
+
+### 1.2.1 Diagrama de requisitos
+
+### 1.2.2 Diagrama de clases de analisis
+
+### 1.2.3 Diagrama de casos de uso
+
+## 1.3 Modelo de Diseño
+
+### 1.2.2 Diagrama de clases de diseño
+
+## 1.4 Implementación
+
+Documentación del componente desarrollado
+
 
 # **4. ITERACIÓN**
 
+## 1.1 Analisis de requisitos
+Documento Análisis de Requisitos
+
+## 1.2 Modelo de Análisis
+
+### 1.2.1 Diagrama de requisitos
+
+### 1.2.2 Diagrama de clases de analisis
+
+### 1.2.3 Diagrama de casos de uso
+
+## 1.3 Modelo de Diseño
+
+### 1.2.2 Diagrama de clases de diseño
+
+## 1.4 Implementación
+
+Documentación del componente desarrollado
+
 # **5. ITERACIÓN**
+
