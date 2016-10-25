@@ -1,5 +1,3 @@
-Contiene todo lo relativo al desarrollo
-
 # **0. PLANIFICACION PUD**
 [Planificación del Proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgaUpIRzA5UnVwSXM/view?usp=sharing)
 
