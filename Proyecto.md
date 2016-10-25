@@ -7,6 +7,8 @@ Despues de una charla, hemos rectificado la planificación en este enlace:
 
 # **1. ITERACIÓN**
 
+## 1.1 Analisis de requisitos
+
 # **2. ITERACIÓN**
 
 # **3. ITERACIÓN**
