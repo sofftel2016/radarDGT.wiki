@@ -3,7 +3,7 @@
 
 Despues de una charla, hemos rectificado la planificación en este enlace:
 
-[Nueva Planificación](https://drive.google.com/file/d/0B5lVA4GF9HEgLWppRjA0Q1ZXaWs/view)
+[Nueva Planificación](https://drive.google.com/file/d/0B5lVA4GF9HEgOTZkNnEybnk5UDQ/view)
 
 # **1. ITERACIÓN**
 
