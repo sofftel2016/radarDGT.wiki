@@ -1,11 +1,12 @@
-# **0. PLANIFICACION PUD**
+# **PLANIFICACION PUD**
 [Planificación del Proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgaUpIRzA5UnVwSXM/view?usp=sharing)
+Despues de una charla, hemos rectificado la planificación en este enlace:
+Nueva Planificación
 
-# **1. FASE INICIO**
-## **1.1. CAPTURA DE REQUISITOS**
+# **1. ITERACCION**
 
-[Enunciado del Proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgQU5nUnd0Q0swTVE/view)
+# **2. ITERACCION**
 
-## **1.2 MODELO DE ANÁLISIS**
+# **3. ITERACCION**
 
-[1.2.1. Diagrama de requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgNXFRb0I4czVtV1E/view)
+# **4. ITERACCION**
