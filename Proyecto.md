@@ -14,7 +14,7 @@ Despues de una charla, hemos rectificado la planificación en este enlace:
 ## 1.2 Modelo de Análisis
 
 ### 1.2.1 Diagrama de requisitos
-[Diagrama de requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgcDhwUUYzUDRadnc/view?usp=sharing)
+[Diagrama UML de requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgcDhwUUYzUDRadnc/view?usp=sharing)
 ### 1.2.2 Diagrama de clases de analisis
 
 ### 1.2.3 Diagrama de casos de uso
