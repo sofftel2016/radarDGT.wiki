@@ -14,6 +14,12 @@ Se muestra la planificacion del proyecto inicial:
 
 ## Iteración 1: Agenda del proyecto
 
+[Agenda del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgTzlROXBMSmwxenM/view)
+
+[Fases del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgYnVRMmZZNnZmZlk/view)
+
+[Diagrama de Gantt](https://drive.google.com/file/d/0B5lVA4GF9HEgRHc1eWRkZUlXdDA/view)
+
 # Elaboración
 
 
