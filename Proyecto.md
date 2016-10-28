@@ -1,95 +1,22 @@
-# **PLANIFICACION PUD**
-[Planificación del Proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgaUpIRzA5UnVwSXM/view?usp=sharing)
+# Proyecto
+Fecha de inicio del proyecto: 27 de Octubre de 2016
+Fecha de finalización del proyecto: 24 de Noviembre de 2016
 
-Despues de una charla, hemos rectificado la planificación en este enlace:
+# Planificacion PUD
+La realización de este proyecto se va a desarrollar con PUD.
+Vamos a mostrar todo lo realizado en las diferentes Fases
 
-[Nueva Planificación](https://drive.google.com/file/d/0B5lVA4GF9HEgOTZkNnEybnk5UDQ/view)
+# Inicio
+## Planificacion del proyecto
+Se muestra la planificacion del proyecto inicial:
+[Planificacion del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgV203WnpKT2VjTlU/view)
 
-# **1. ITERACIÓN**
+## Agenda del proyecto
 
-## 1.1 Analisis de requisitos
+# Elaboración
 
-[Documento Análisis de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgN3RuRC1zRENrM0U/view)
+# Construcción
 
-## 1.2 Modelo de Análisis
+# Transición
 
-### 1.2.1 Diagrama de requisitos
-[Diagrama UML de requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgcDhwUUYzUDRadnc/view?usp=sharing)
-### 1.2.2 Diagrama de clases de analisis
-
-### 1.2.3 Diagrama de casos de uso
-
-## 1.3 Modelo de Diseño
-
-### 1.2.2 Diagrama de clases de diseño
-
-## 1.4 Implementación
-
-Documentación del componente desarrollado
-
-# **2. ITERACIÓN**
-
-## 1.1 Analisis de requisitos
-Documento Análisis de Requisitos
-
-## 1.2 Modelo de Análisis
-
-### 1.2.1 Diagrama de requisitos
-
-### 1.2.2 Diagrama de clases de analisis
-
-### 1.2.3 Diagrama de casos de uso
-
-## 1.3 Modelo de Diseño
-
-### 1.2.2 Diagrama de clases de diseño
-
-## 1.4 Implementación
-
-Documentación del componente desarrollado
-
-# **3. ITERACIÓN**
-
-## 1.1 Analisis de requisitos
-Documento Análisis de Requisitos
-
-## 1.2 Modelo de Análisis
-
-### 1.2.1 Diagrama de requisitos
-
-### 1.2.2 Diagrama de clases de analisis
-
-### 1.2.3 Diagrama de casos de uso
-
-## 1.3 Modelo de Diseño
-
-### 1.2.2 Diagrama de clases de diseño
-
-## 1.4 Implementación
-
-Documentación del componente desarrollado
-
-
-# **4. ITERACIÓN**
-
-## 1.1 Analisis de requisitos
-Documento Análisis de Requisitos
-
-## 1.2 Modelo de Análisis
-
-### 1.2.1 Diagrama de requisitos
-
-### 1.2.2 Diagrama de clases de analisis
-
-### 1.2.3 Diagrama de casos de uso
-
-## 1.3 Modelo de Diseño
-
-### 1.2.2 Diagrama de clases de diseño
-
-## 1.4 Implementación
-
-Documentación del componente desarrollado
-
-# **5. ITERACIÓN**
 
