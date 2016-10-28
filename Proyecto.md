@@ -7,13 +7,14 @@ La realización de este proyecto se va a desarrollar con PUD.
 Vamos a mostrar todo lo realizado en las diferentes Fases
 
 # Inicio
-## Planificacion del proyecto
+## Iteración 0: Planificacion del proyecto
 Se muestra la planificacion del proyecto inicial:
-[Planificacion del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgV203WnpKT2VjTlU/view)
+[Planificacion del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgUHhEd25ZX2NKdDA/view)
 
-## Agenda del proyecto
+## Iteración 1: Agenda del proyecto
 
 # Elaboración
+
 
 # Construcción
 
