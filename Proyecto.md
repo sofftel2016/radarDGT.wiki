@@ -1,5 +1,6 @@
 # Proyecto
 Fecha de inicio del proyecto: 27 de Octubre de 2016
+
 Fecha de finalización del proyecto: 24 de Noviembre de 2016
 
 # Planificacion PUD
