@@ -38,7 +38,7 @@ Se muestra la planificacion del proyecto inicial:
 ###Análisis
 
 ####Diagrama de requisitos
-[Diagrama de Requisitos](https://drive.google.com/file/d/0B8JibfB_pGzzdy1Ia0JKZWprb2s/view)
+[Diagrama de Requisitos](https://drive.google.com/file/d/0B8JibfB_pGzzMmkzN3VFRkQ5dGM/view)
 
 ####Diagrama de Casos de Uso
 [Diagrama CDU](https://drive.google.com/file/d/0B8JibfB_pGzzZVNoU1AzX2hqbzg/view)
