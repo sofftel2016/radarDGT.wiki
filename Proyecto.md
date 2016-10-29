@@ -10,17 +10,25 @@ Vamos a mostrar todo lo realizado en las diferentes Fases
 # Inicio
 ## Iteración 0: Planificacion del proyecto
 Se muestra la planificacion del proyecto inicial:
-[Planificacion del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgUHhEd25ZX2NKdDA/view)
+[Planificacion del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgQTdWRzJjcG1fd3M/view)
 
 ## Iteración 1: Agenda del proyecto
 
-[Agenda del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgTzlROXBMSmwxenM/view)
+[Agenda del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgOHBSZFVCTVhrTms/view)
 
 [Fases del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgYnVRMmZZNnZmZlk/view)
 
 [Diagrama de Gantt](https://drive.google.com/file/d/0B5lVA4GF9HEgRHc1eWRkZUlXdDA/view)
 
 # Elaboración
+
+## Iteración 2: Profundizacion en los requisitos de nuestro sistema:
+
+[Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgN19ZMW1Ic3J4dDg/view)
+
+## Iteración 3: Definir objetos de dominio y persistencia de mi sistema
+
+[Objetos](https://drive.google.com/file/d/0B5lVA4GF9HEgaTRGZ2QySTM3WEU/view)
 
 
 # Construcción
