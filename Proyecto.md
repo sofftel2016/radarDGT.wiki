@@ -33,6 +33,12 @@ Se muestra la planificacion del proyecto inicial:
 
 # Construcción
 
+##Iteración 4: Descripción CDU Cambio propietario vehiculo
+
+###Análisis
+
+####Diagrama de requisitos
+
 # Transición
 
 
