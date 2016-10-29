@@ -38,7 +38,7 @@ Se muestra la planificacion del proyecto inicial:
 ###Análisis
 
 ####Diagrama de requisitos
-[Objetos](https://drive.google.com/file/d/0B8JibfB_pGzzdy1Ia0JKZWprb2s/view)
+[Diagrama de Requisitos](https://drive.google.com/file/d/0B8JibfB_pGzzdy1Ia0JKZWprb2s/view)
 
 # Transición
 
