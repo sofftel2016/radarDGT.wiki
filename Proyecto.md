@@ -10,15 +10,26 @@ Vamos a mostrar todo lo realizado en las diferentes Fases
 # Inicio
 ## Iteración 0: Planificacion del proyecto
 Se muestra la planificacion del proyecto inicial:
-[Planificacion del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgQTdWRzJjcG1fd3M/view)
+[Planificacion del proyecto v1.0](https://drive.google.com/file/d/0B5lVA4GF9HEgQTdWRzJjcG1fd3M/view)
 
 ## Iteración 1: Agenda del proyecto
 
-[Agenda del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgOHBSZFVCTVhrTms/view)
+[Agenda del proyecto v1.0](https://drive.google.com/file/d/0B5lVA4GF9HEgOHBSZFVCTVhrTms/view)
 
-[Fases del proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgYnVRMmZZNnZmZlk/view)
+[Fases del proyecto v1.0](https://drive.google.com/file/d/0B5lVA4GF9HEgYnVRMmZZNnZmZlk/view)
 
-[Diagrama de Gantt](https://drive.google.com/file/d/0B5lVA4GF9HEgRHc1eWRkZUlXdDA/view)
+[Diagrama de Gantt v1.0](https://drive.google.com/file/d/0B5lVA4GF9HEgRHc1eWRkZUlXdDA/view)
+
+Nota: Se ha modificado la agenda del proyecto, por motivos de una mala planificacion.
+
+Aqui se encuentran la version 1.1
+
+[Agenda del proyecto v1.1](https://drive.google.com/file/d/0B5lVA4GF9HEgQWhYUmVYb0hOaUE/view)
+
+[Fases del proyecto v1.1](https://drive.google.com/file/d/0B5lVA4GF9HEgcE9maFZKMEhJTEk/view)
+
+[Diagrama de Gantt v1.1](https://drive.google.com/file/d/0B5lVA4GF9HEgMEptYm5tdFBjcGs/view)
+
 
 # Elaboración
 
