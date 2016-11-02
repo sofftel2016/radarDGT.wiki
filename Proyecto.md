@@ -56,6 +56,11 @@ Aqui se encuentran la version 1.1
 
 ###Diagrama de clases de análisis
 [Diagrama de clases de análisis](https://drive.google.com/file/d/0B6xf0uHg41bfVWREME5DQ1dxVUE/view)
+
+###Diseño
+
+###Diagrama de clases de diseño
+[Diagrama de clases de diseño](https://drive.google.com/file/d/0B8HKfwKGOjGkbnZTRFRidkxQb00/view)
 # Transición
 
 
