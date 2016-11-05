@@ -67,6 +67,7 @@ Aqui se encuentran la version 1.1
 ###Análisis
 
 ####Diagrama de Requisitos
+[Diagrama de Requisitos](https://drive.google.com/file/d/0B8JibfB_pGzzX0dMMUNmWWdXODA/view)
 
 ####Diagrama de casos de uso
 
