@@ -70,7 +70,7 @@ Aqui se encuentran la version 1.1
 [Diagrama de Requisitos](https://drive.google.com/file/d/0B8JibfB_pGzzX0dMMUNmWWdXODA/view)
 
 ####Diagrama de casos de uso
-
+[Diagrama de CDU](https://drive.google.com/file/d/0B8JibfB_pGzzTVJLbkNXT0czN00/view)
 ####Diagrama de clases de análisis
 
 
