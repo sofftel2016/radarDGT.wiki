@@ -73,6 +73,10 @@ Aqui se encuentran la version 1.1
 [Diagrama de CDU](https://drive.google.com/file/d/0B8JibfB_pGzzTVJLbkNXT0czN00/view)
 ####Diagrama de clases de análisis
 [Diagrama de clases de análisis](https://drive.google.com/file/d/0B6xf0uHg41bfTnUta29DdmVUU1U/view)
+[Diagrama de clases de análisis v1.1](https://drive.google.com/file/d/0B6xf0uHg41bfOEQwWjQ1R3h0LTQ/view)
+
+###Diagrama de clases de diseño
+[Diagrama de clases de diseño](https://drive.google.com/file/d/0B6xf0uHg41bfOVdERnVWZU1oX00/view)
 
 # Transición
 
