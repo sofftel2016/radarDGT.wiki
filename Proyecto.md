@@ -83,6 +83,15 @@ Aqui se encuentran la version 1.1
 ###Diagrama de clases de diseño
 [Diagrama de clases de diseño](https://drive.google.com/file/d/0B6xf0uHg41bfVUNSbE9EWW56azA/view)
 
+## Iteración 6
+
+### Analisis
+### Diagrama de requisitos
+[Diagrama de requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgSTM5NlZNd1dfWVE/view)
+
+### Diagrama de casos de uso
+[Diagrama de casos de uso](https://drive.google.com/file/d/0B5lVA4GF9HEgTENMQjBxeEJYaFU/view)
+
 # Transición
 
 
