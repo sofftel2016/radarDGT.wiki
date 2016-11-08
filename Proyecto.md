@@ -92,6 +92,8 @@ Aqui se encuentran la version 1.1
 ### Diagrama de casos de uso
 [Diagrama de casos de uso](https://drive.google.com/file/d/0B5lVA4GF9HEgTENMQjBxeEJYaFU/view)
 
+### Diagrama de clases de analisis
+[Diagrama de clases](https://drive.google.com/file/d/0B5lVA4GF9HEgV25IbGFGYURFemM/view)
 # Transición
 
 
