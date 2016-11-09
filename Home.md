@@ -3,7 +3,7 @@ El proyecto de la DGT, consta de desarrollar un software para la gestion de mult
 
 [Actas de reuniones](https://github.com/sofftel2016/radarDGT/wiki/Actas-Reuniones)
 
-[Wiki]()
+[Wiki](https://github.com/sofftel2016/radarDGT/wiki/Proyecto)
 
 
 
