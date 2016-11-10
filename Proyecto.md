@@ -87,7 +87,7 @@ Aqui se encuentran la version 1.1
 
 ## Iteración 6
 
-### Analisis
+### Análisis
 ### Diagrama de requisitos
 [Diagrama de requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgSTM5NlZNd1dfWVE/view)
 
@@ -101,6 +101,15 @@ Aqui se encuentran la version 1.1
 
 ###Diagrama de clases de diseño
 [Diagrama de clases de diseño](https://drive.google.com/file/d/0B5lVA4GF9HEgS2xQSDFCQ2pXOVU/view)
+
+
+## Iteración 7
+
+### Análisis
+
+####Diagrama de Requisitos
+[Diagrama de requisitos](https://drive.google.com/file/d/0B8JibfB_pGzzRjdKS0dObERoU2s/view)
+
 # Transición
 
 
