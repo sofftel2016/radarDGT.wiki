@@ -110,6 +110,9 @@ Aqui se encuentran la version 1.1
 ####Diagrama de Requisitos
 [Diagrama de requisitos](https://drive.google.com/file/d/0B8JibfB_pGzzRjdKS0dObERoU2s/view)
 
+####Diagrama de Casos de Uso
+[Diagrama de CDU](https://drive.google.com/file/d/0B8JibfB_pGzzX3ZER3pVZmljdWs/view)
+
 # Transición
 
 
