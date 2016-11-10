@@ -113,6 +113,8 @@ Aqui se encuentran la version 1.1
 ####Diagrama de Casos de Uso
 [Diagrama de CDU](https://drive.google.com/file/d/0B8JibfB_pGzzX3ZER3pVZmljdWs/view)
 
+####Diagrama de clases de análisis
+[Diagrama de clases de análisis]
 # Transición
 
 
