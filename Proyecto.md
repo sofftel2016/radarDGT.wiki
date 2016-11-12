@@ -121,6 +121,10 @@ Aqui se encuentran la version 1.1
 ###Diagrama de clases de diseño
 [Diagrama de clases de diseño](https://drive.google.com/file/d/0B6xf0uHg41bfX3l0UV9sTTQ5Sms/view)
 
+Nota: se ha modificado el diagrama de clases de diseño
 
+Aqui se encuentran la version 1.1
+
+[Diagrama de clases de diseño v1.1](https://drive.google.com/file/d/0B6xf0uHg41bfTF95aGlNWlI4bEk/view)
 ###Transición
 
