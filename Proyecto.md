@@ -1,6 +1,6 @@
 En este apartado, se va a mostrar todo el desarrollo del proyecto Radar DGT [ACTUALIZADO]
 ## Proyecto
-Fecha de inicio del proyecto: 27 de Octubre de 2016
+Fecha de inicio del proyecto: 20 de Octubre de 2016
 
 Fecha de finalización del proyecto: 9 de Diciembre de 2016
 
