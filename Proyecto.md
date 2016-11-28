@@ -38,8 +38,11 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 
 ### Implementacion
 Se ha empezado a desarrollar la arquitectura del proyecto generando la versión 1.0.0 con los siguientes modulos:
+
  -com.sofftel.radardgt.cambioprovehi.dominio
+
  -com.sofftel.radardgt.cambioprovehi.persistencia
+
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
 
