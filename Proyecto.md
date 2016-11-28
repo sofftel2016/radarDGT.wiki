@@ -13,14 +13,26 @@ La realizacion, de este proyecto se va a realizar, siguiendo la metodologia del 
 
 La forma de organizar la informacion, mostrada en la wiki, se va a ir organizando por fases, y dentro se va a mostrar todo lo relacionado a la documentacion de cada iteracion, y el artefacto producido.
 
-### Fase de Inicio
+## Fase de Inicio
 #### Iteración 0: Plan de Proyecto
 
 [Plan de proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEga1dlaHZnNU5IYkk/view)
 
-### Fase de Elaboracion
+## Fase de Elaboracion
 #### Iteración 1: Cambio de propietario de vehículo
 
+### Captura de Requisitos
 [Especificacion de Requisitos del Sistema](https://drive.google.com/file/d/0B5lVA4GF9HEga091bkFKSUNrZzA/view?pli=1)
 
 [Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgSjFqQ0NHQk9NOUk/view)
+
+[Diagrama de Casos de Uso](https://drive.google.com/file/d/0B5lVA4GF9HEgMk9GeG5kVTRZQjg/view)
+
+### Análisis
+
+### Diseño
+
+### Implementacion
+
+### Testing
+Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
