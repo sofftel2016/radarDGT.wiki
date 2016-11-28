@@ -34,6 +34,8 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 
 ### Diseño
 
+[Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B8HKfwKGOjGkbnZTRFRidkxQb00/view)
+
 ### Implementacion
 
 ### Testing
@@ -54,6 +56,8 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 [Diagrama de Clases de Análisis](https://drive.google.com/open?id=0B8JibfB_pGzzS2dPaGdaNzNrS1U)
 
 ### Diseño
+
+[Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfVUNSbE9EWW56azA/view)
 
 ### Implementacion
 
