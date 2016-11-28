@@ -37,7 +37,7 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 [Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B8HKfwKGOjGkbnZTRFRidkxQb00/view)
 
 ### Implementacion
-Se ha empezado a desarrollar la arquitectura del proyecto generando la versión 1.0.0 con los siguientes modulos:
+Se ha empezado a crear la arquitectura del proyecto generando la versión 1.0.0 con los siguientes modulos:
 
  -com.sofftel.radardgt.cambioprovehi.dominio
 
