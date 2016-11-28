@@ -39,10 +39,11 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
 
+## Fase de Construcción
 #### Iteración 2: Sanción del conductor
 
 ### Captura de Requisitos
-[Especificacion de Requisitos del Sistema](https://drive.google.com/file/d/0B5lVA4GF9HEgcFdDVDBPRktjYnc/view)
+[Especificacion de Requisitos del Sistema ](https://drive.google.com/file/d/0B5lVA4GF9HEgcFdDVDBPRktjYnc/view)
 
 [Diagrama de Requisitos]()
 
