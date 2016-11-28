@@ -18,3 +18,7 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 
 [Plan de proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEga1dlaHZnNU5IYkk/view)
 
+### Fase de Elaboracion
+#### Iteración 1: Cambio de propietario de vehículo
+
+[Especificacion de Requisitos del Sistema](https://drive.google.com/file/d/0B5lVA4GF9HEga091bkFKSUNrZzA/view?pli=1)
