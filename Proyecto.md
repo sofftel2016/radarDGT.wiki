@@ -16,7 +16,7 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 ## Fase de Inicio
 #### Iteración 0: Plan de Proyecto
 
-[Plan de proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEga1dlaHZnNU5IYkk/view)
+[Plan de proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEgcWFCb3Y5OWFxRDA/view)
 
 ## Fase de Elaboracion
 #### Iteración 1: Cambio de propietario de vehículo
@@ -31,6 +31,26 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 ### Análisis
 
 [Diagrama de Clases de Análisis](https://drive.google.com/open?id=0B8JibfB_pGzzLWlsam53SnkwdHc)
+
+### Diseño
+
+### Implementacion
+
+### Testing
+Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
+
+#### Iteración 2: Sanción del conductor
+
+### Captura de Requisitos
+[Especificacion de Requisitos del Sistema](https://drive.google.com/file/d/0B5lVA4GF9HEgcFdDVDBPRktjYnc/view)
+
+[Diagrama de Requisitos]()
+
+[Diagrama de Casos de Uso]()
+
+### Análisis
+
+[Diagrama de Clases de Análisis]()
 
 ### Diseño
 
