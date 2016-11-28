@@ -45,9 +45,9 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 ### Captura de Requisitos
 [Especificacion de Requisitos del Sistema ](https://drive.google.com/file/d/0B5lVA4GF9HEgcFdDVDBPRktjYnc/view)
 
-[Diagrama de Requisitos]()
+[Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgcVktQjlfZ3kyOWM/view)
 
-[Diagrama de Casos de Uso]()
+
 
 ### Análisis
 
