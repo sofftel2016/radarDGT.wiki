@@ -22,3 +22,5 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 #### Iteración 1: Cambio de propietario de vehículo
 
 [Especificacion de Requisitos del Sistema](https://drive.google.com/file/d/0B5lVA4GF9HEga091bkFKSUNrZzA/view?pli=1)
+
+[Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgSjFqQ0NHQk9NOUk/view)
