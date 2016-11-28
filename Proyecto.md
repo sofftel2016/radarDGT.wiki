@@ -16,4 +16,5 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 ### Fase de Inicio
 #### Iteración 0: Plan de Proyecto
 
+[Plan de proyecto](https://drive.google.com/file/d/0B5lVA4GF9HEga1dlaHZnNU5IYkk/view)
 
