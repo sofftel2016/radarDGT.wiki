@@ -74,3 +74,25 @@ Se continua creando la arquitectura del proyecto, subiendo esta iteracion se aum
 
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
+
+#### Iteración 3: Apertura de Expediente
+
+### Captura de Requisitos
+[Especificacion de Requisitos del Sistema ]()
+
+[Diagrama de Requisitos]()
+
+[Diagrama de Casos de Uso]()
+
+### Análisis
+
+[Diagrama de Clases de Análisis]()
+
+### Diseño
+
+[Diagrama de Clases de Diseño]()
+
+### Implementacion
+
+### Testing
+Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
