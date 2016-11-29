@@ -39,9 +39,9 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 ### Implementacion
 Se ha empezado a crear la arquitectura del proyecto generando la versión 1.0.0 con los siguientes modulos:
 
- -com.sofftel.radardgt.cambioprovehi.dominio
+ -com.radardgt.iteracion1.cambiopropietariovehiculo.dominio
 
- -com.sofftel.radardgt.cambioprovehi.persistencia
+ -com.radardgt.iteracion1.cambiopropietariovehiculo.persistencia
 
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
@@ -65,6 +65,12 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 [Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfVUNSbE9EWW56azA/view)
 
 ### Implementacion
+
+Se continua creando la arquitectura del proyecto, subiendo esta iteracion se aumenta la version a la 1.1.0
+
+ -com.radardgt.iteracion2.sancionconductor.dominio
+
+ -com.radardgt.iteracion2.sancionconductor.persistencia
 
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
