@@ -130,6 +130,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 [Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfV0dpbkRkSGlEaGM/view)
 
+[Diagrama de Clases de Diseño v1.1](https://drive.google.com/file/d/0B6xf0uHg41bfV0dpbkRkSGlEaGM/view)
 ### Implementacion
 
 ### Testing
