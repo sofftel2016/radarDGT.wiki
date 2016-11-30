@@ -91,7 +91,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ### Análisis
 * Se ha retrasado un dia por motivos personales.
-[Diagrama de Clases de Análisis]()
+[Diagrama de Clases de Análisis](https://drive.google.com/file/d/0B8JibfB_pGzzdmpZS0M1U25oVnc/view)
 
 ### Diseño
 
