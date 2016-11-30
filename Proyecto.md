@@ -103,3 +103,25 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
+
+#### Iteración 4: Pago de Sanción
+
+### Captura de Requisitos
+
+[Especificacion de Requisitos del Sistema ](https://drive.google.com/file/d/0B5lVA4GF9HEgblctR1NoeW1pTGc/view)
+
+
+
+### Análisis
+* Se ha retrasado un dia por motivos personales.
+
+[Diagrama de Clases de Análisis](https://drive.google.com/file/d/0B8JibfB_pGzzdmpZS0M1U25oVnc/view)
+
+### Diseño
+
+[Diagrama de Clases de Diseño]()
+
+### Implementacion
+
+### Testing
+Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
