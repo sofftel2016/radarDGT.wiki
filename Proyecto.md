@@ -78,6 +78,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 #### Iteración 3: Apertura de Expediente
 
 ### Captura de Requisitos
+* Se ha retrasado un dia por motivos personales
 [Especificacion de Requisitos del Sistema ](https://drive.google.com/file/d/0B5lVA4GF9HEgbTc1OEVCSW43TEE/view)
 
 [Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgZ3NZa19ra0J2aU0/view)
@@ -85,7 +86,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 [Diagrama de Casos de Uso](https://drive.google.com/file/d/0B5lVA4GF9HEgZXB5cGt1SDBueVk/view)
 
 ### Análisis
-
+* Se ha retrasado un dia por motivos personales.
 [Diagrama de Clases de Análisis]()
 
 ### Diseño
