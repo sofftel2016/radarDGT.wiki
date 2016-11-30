@@ -40,6 +40,8 @@ La forma de organizar la informacion, mostrada en la wiki, se va a ir organizand
 
 [Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B8HKfwKGOjGkbnZTRFRidkxQb00/view)
 
+[Diagrama de Clases de Diseño v1.1](https://drive.google.com/file/d/0B6xf0uHg41bfX1R5bFU4cHU2Q1U/view)
+
 ### Implementacion
 Se ha empezado a crear la arquitectura del proyecto generando la versión 1.0.0 con los siguientes modulos:
 
