@@ -50,11 +50,11 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 #### Iteración 2: Sanción del conductor
 
 ### Captura de Requisitos
-[Especificacion de Requisitos del Sistema ](https://drive.google.com/file/d/0B5lVA4GF9HEgcFdDVDBPRktjYnc/view)
+[Especificacion de Requisitos del Sistema v1.1](https://drive.google.com/file/d/0B5lVA4GF9HEga1JKdENJbThXRW8/view)
 
-[Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgcVktQjlfZ3kyOWM/view)
+[Diagrama de Requisitos v1.1](https://drive.google.com/file/d/0B5lVA4GF9HEgWktTQzUyX1hieVk/view)
 
-[Diagrama de Casos de Uso](https://drive.google.com/file/d/0B5lVA4GF9HEgVFVFLWZGTFJESE0/view)
+[Diagrama de Casos de Uso v1.1](https://drive.google.com/file/d/0B5lVA4GF9HEgNk1qbFVPU25YY1k/view)
 
 ### Análisis
 
