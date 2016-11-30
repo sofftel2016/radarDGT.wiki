@@ -103,6 +103,8 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 [Diagrama de Clases de Diseño v1.1](https://drive.google.com/file/d/0B6xf0uHg41bfal9NVFV5SXRnMzQ/view)
 
+[Diagrama de Clases de Diseño v1.2](https://drive.google.com/file/d/0B6xf0uHg41bfWGJZY00yaUlZeUE/view)
+
 ### Implementacion
 
 ### Testing
