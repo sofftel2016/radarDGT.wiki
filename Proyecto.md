@@ -13,6 +13,10 @@ La realizacion, de este proyecto se va a realizar, siguiendo la metodologia del 
 
 La forma de organizar la informacion, mostrada en la wiki, se va a ir organizando por fases, y dentro se va a mostrar todo lo relacionado a la documentacion de cada iteracion, y el artefacto producido.
 
+### SCRIPT DE LA BBDD
+[Oracle](https://drive.google.com/file/d/0B5lVA4GF9HEgaTdtSkhZWllBSnc/view)
+
+[MYSQL](https://drive.google.com/file/d/0B5lVA4GF9HEgN3lybUpwaTVaRmc/view)
 ## Fase de Inicio
 #### Iteración 0: Plan de Proyecto
 
