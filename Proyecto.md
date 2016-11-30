@@ -109,6 +109,12 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ### Implementacion
 
+Se continua creando la arquitectura del proyecto, con esta iteración se aumenta la versión a la 1.2.0
+
+ -com.radardgt.iteracion3.aperturadeexpediente.dominio
+
+ -com.radardgt.iteracion3.aperturadeexpediente.persistencia
+
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
 
