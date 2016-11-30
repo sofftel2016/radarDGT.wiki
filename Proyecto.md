@@ -68,7 +68,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ### Diseño
 
-[Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfVUNSbE9EWW56azA/view)
+[Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfRVFkeHo5NTdIbWc/view)
 
 ### Implementacion
 
@@ -99,7 +99,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ### Diseño
 
-[Diagrama de Clases de Diseño]()
+[Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfWnE1OTR5cF9xT28/view)
 
 ### Implementacion
 
