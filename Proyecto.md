@@ -82,7 +82,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 [Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgZ3NZa19ra0J2aU0/view)
 
-[Diagrama de Casos de Uso]()
+[Diagrama de Casos de Uso](https://drive.google.com/file/d/0B5lVA4GF9HEgZXB5cGt1SDBueVk/view)
 
 ### Análisis
 
