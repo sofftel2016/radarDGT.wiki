@@ -78,7 +78,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 #### Iteración 3: Apertura de Expediente
 
 ### Captura de Requisitos
-[Especificacion de Requisitos del Sistema ]()
+[Especificacion de Requisitos del Sistema ](https://drive.google.com/file/d/0B5lVA4GF9HEgbTc1OEVCSW43TEE/view)
 
 [Diagrama de Requisitos]()
 
