@@ -129,7 +129,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 [Diagrama de Casos de Uso](https://drive.google.com/file/d/0B5lVA4GF9HEga3V6czlacDZJWUU/view)
 
 ### Análisis
-
+**Retrasado dos días por motivos personales
 [Diagrama de Clases de Análisis](https://drive.google.com/file/d/0B8JibfB_pGzzVnBvYlNOODRYUTg/view)
 
 ### Diseño
