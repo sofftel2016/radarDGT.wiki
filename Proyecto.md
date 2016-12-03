@@ -130,6 +130,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ### Análisis
 **Retrasado dos días por motivos personales
+
 [Diagrama de Clases de Análisis](https://drive.google.com/file/d/0B8JibfB_pGzzVnBvYlNOODRYUTg/view)
 
 ### Diseño
