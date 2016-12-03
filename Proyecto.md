@@ -164,7 +164,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ### Diseño
 
-[Diagrama de Clases de Diseño]()
+[Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfR3JCRHM1LUhJYlk/view)
 
 [Diagrama de Clases de Diseño v1.1]()
 
