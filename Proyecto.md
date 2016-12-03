@@ -152,7 +152,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 [Especificacion de Requisitos del Sistema ](https://drive.google.com/file/d/0B5lVA4GF9HEgcnFkMHE3djJ6OWM/view)
 
-[Diagrama de Requisitos]()
+[Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgTlFyNlktcnQ1RmM/view)
 
 [Diagrama de Casos de Uso]()
 
