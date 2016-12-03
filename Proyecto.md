@@ -154,7 +154,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 [Diagrama de Requisitos](https://drive.google.com/file/d/0B5lVA4GF9HEgTlFyNlktcnQ1RmM/view)
 
-[Diagrama de Casos de Uso]()
+[Diagrama de Casos de Uso](https://drive.google.com/file/d/0B5lVA4GF9HEgb2ZocXlZaXRGeWc/view)
 
 ### Análisis
 
