@@ -142,6 +142,11 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 [Diagrama de Clases de Diseño v1.2](https://drive.google.com/file/d/0B6xf0uHg41bfYk03VS1PbFZaUUE/view)
 
 ### Implementacion
+Se continua creando la arquitectura del proyecto, con esta iteración se aumenta la versión a la 1.3.0
+
+ -com.radardgt.iteracion4.pagosancion.dominio
+
+ -com.radardgt.iteracion4.pagosancion.persistencia
 
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
@@ -166,11 +171,12 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 [Diagrama de Clases de Diseño](https://drive.google.com/file/d/0B6xf0uHg41bfR3JCRHM1LUhJYlk/view)
 
-[Diagrama de Clases de Diseño v1.1]()
-
-[Diagrama de Clases de Diseño v1.2]()
-
 ### Implementacion
+Se continua creando la arquitectura del proyecto, con esta iteración se aumenta la versión a la 1.4.0:
+
+ -com.radardgt.iteracion5.simulacionfuncionamientoradar.dominio
+
+ -com.radardgt.iteracion5.simulacionfuncionamientoradar.persistencia
 
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
