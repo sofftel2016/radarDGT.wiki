@@ -183,7 +183,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 
 ## Fase de Transición
 
-### Iteración 6
+### Iteración 6:Integración
 
 En esta iteración se ha producido el sistema final, y se ha documentado.
 
