@@ -180,3 +180,11 @@ Se continua creando la arquitectura del proyecto, con esta iteración se aumenta
 
 ### Testing
 Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica.
+
+## Fase de Transición
+
+### Iteración 6
+
+En esta iteración se ha producido el sistema final, y se ha documentado.
+
+[Documentación del producto](https://drive.google.com/file/d/0B5lVA4GF9HEgS0NmM1h1cXRoRTA/view)
