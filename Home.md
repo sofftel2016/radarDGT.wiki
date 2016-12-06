@@ -5,7 +5,7 @@ El proyecto de la DGT, consta de desarrollar un software para la gestion de mult
 
 [Enunciado](https://drive.google.com/file/d/0B5lVA4GF9HEgQU5nUnd0Q0swTVE/view)
 
-[Wiki del Proyecto](https://github.com/sofftel2016/radarDGT/wiki/Proyecto)
+[Wiki del Proyecto](https://github.com/sofftel2016/radarDGT/wiki/Radar-DGT)
 
 
 
