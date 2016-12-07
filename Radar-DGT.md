@@ -6,6 +6,8 @@ Fecha de finalización del proyecto: 9 de Diciembre de 2016
 
 [Información Adicional](https://drive.google.com/file/d/0B5lVA4GF9HEgUjFmdmRsM0ZVcXM/view)
 
+[DESCARGA DEL PROYECTO EN VISUAL PARADIGM](https://drive.google.com/file/d/0B5lVA4GF9HEgbUFRM282UkRXWUU/view)
+
 ## Planificacion del proyecto
 La realizacion, de este proyecto se va a realizar, siguiendo la metodologia del proceso unificado de desarrollo.
 
