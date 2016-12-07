@@ -6,6 +6,8 @@ Fecha de finalización del proyecto: 9 de Diciembre de 2016
 
 [Información Adicional](https://drive.google.com/file/d/0B5lVA4GF9HEgUjFmdmRsM0ZVcXM/view)
 
+[Plan de gestion de Configuracion](https://drive.google.com/file/d/0B5lVA4GF9HEgaEp2TUxHeGV3dVk/view)
+
 [DESCARGA DEL PROYECTO EN VISUAL PARADIGM](https://drive.google.com/file/d/0B5lVA4GF9HEgbUFRM282UkRXWUU/view)
 
 ## Planificacion del proyecto
