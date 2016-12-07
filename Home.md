@@ -9,4 +9,4 @@ El proyecto de la DGT, consta de desarrollar un software para la gestion de mult
 
 [Evaluación de la calidad del producto software](https://github.com/sofftel2016/radarDGT/wiki/Evaluaci%C3%B3n-de-la-Calidad)
 
-![Radar](http://www.hoy.es/noticias/201501/08/media/78442283.jpg)
+![Radar](https://www.dropbox.com/s/w3ks4tfugeb688d/customLogo.gif.png?dl=0)
