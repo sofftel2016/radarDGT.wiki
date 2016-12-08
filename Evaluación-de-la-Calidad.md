@@ -10,7 +10,7 @@ Ahora vamos a mostrar un documento, que muestra el Quality by Design:
 
 Evaluación Inicial realizada el 7 de Diciembre de 2016:
 
-[Resultado de la evaluacion]()
+[Resultado de la evaluacion](https://drive.google.com/file/d/0B5lVA4GF9HEgYl9FcG4xX2VZU3c/view)
 
 Modelo de mejora siguiendo el ISO 15504:
 
