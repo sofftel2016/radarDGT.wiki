@@ -16,6 +16,6 @@ Modelo de mejora siguiendo el ISO 15504:
 
 [Modelo de mejora](https://drive.google.com/file/d/0B5lVA4GF9HEgcFVrbDBpbS1aQ0E/view)
 
-Evaluacion Final realizada el 30 de Diciembre de 2016:
+Evaluacion Final realizada el 8 de Diciembre de 2016:
 
-[Resultado de la evaluacion]
+[Resultado de la evaluacion](https://drive.google.com/file/d/0B5lVA4GF9HEgTWFPUjd3NERNZDg/view)
