@@ -194,3 +194,7 @@ Esta parte del sistema se desarrollara, para el siguiente bloque de la práctica
 En esta iteración se ha producido el sistema final, y se ha documentado.
 
 [Documentación del producto](https://drive.google.com/file/d/0B5lVA4GF9HEgS0NmM1h1cXRoRTA/view)
+
+### Iteración 7: Entrega del producto
+
+Se realiza la entrega con el cliente el dia 9 de Diciembre 
